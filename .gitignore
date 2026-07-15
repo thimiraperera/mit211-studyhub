@@ -1,0 +1,12 @@
+# Lecture audio (~122MB of MP3s) is kept out of git deliberately: large binaries
+# are painful to remove from history later, and the player hides itself when a
+# file is absent, so the site degrades cleanly without them.
+audio/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+node_modules/
