@@ -24,10 +24,9 @@ Any static file server works just as well.
 
 ## Audio
 
-Each lecture can show a narration player that reads from `audio/lecture-NN.mp3`.
-Those files are not tracked in this repo (see `.gitignore`), so the player hides
-itself automatically. Drop MP3s named `lecture-01.mp3` … `lecture-15.mp3` into an
-`audio/` folder to enable it.
+Each lecture has a narration player that reads from `audio/lecture-NN.mp3`
+(`lecture-01.mp3` … `lecture-15.mp3`). If a file is missing the player hides
+itself, so the app still works without it.
 
 ## Layout
 
